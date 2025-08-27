@@ -1,6 +1,8 @@
 # AI Story Generator
 
 A modern web application that generates creative stories with different characters based on your storyline input. Built with React, Node.js, and OpenAI's GPT-4.
+<img width="2880" height="6280" alt="screencapture-localhost-3001-2025-08-27-11_27_34" src="https://github.com/user-attachments/assets/d3764633-7e2a-490c-ac28-2a9a0f16e2e5" />
+
 
 ## ✨ Features
 
